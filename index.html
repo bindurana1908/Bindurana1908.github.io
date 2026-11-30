@@ -1,0 +1,307 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bindu Rana | Senior .NET Full Stack Developer</title>
+<meta name="description" content="Portfolio of Bindu Rana, Senior .NET Full Stack Developer with 10+ years of experience in C#, .NET Core, ASP.NET and SQL Server.">
+
+<style>
+:root {
+  --navy: #14243d;
+  --blue: #2563eb;
+  --light: #f4f7fb;
+  --text: #344256;
+  --muted: #64748b;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: var(--text);
+  line-height: 1.7;
+  background: white;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 8%;
+  background: white;
+  position: sticky;
+  top: 0;
+  box-shadow: 0 2px 12px #0000000c;
+  z-index: 10;
+}
+.logo { font-size: 21px; font-weight: bold; color: var(--navy); }
+nav a {
+  text-decoration: none;
+  color: var(--text);
+  margin-left: 22px;
+  font-size: 14px;
+}
+nav a:hover { color: var(--blue); }
+.hero {
+  padding: 105px 8%;
+  background: linear-gradient(120deg, #14243d, #233e65);
+  color: white;
+}
+.hero-content { max-width: 850px; }
+.eyebrow { color: #93c5fd; font-weight: bold; }
+.hero h1 { font-size: clamp(36px, 6vw, 58px); line-height: 1.15; margin: 15px 0; }
+.hero p { font-size: 19px; color: #dbeafe; max-width: 700px; }
+.button {
+  display: inline-block;
+  padding: 12px 23px;
+  border-radius: 6px;
+  background: var(--blue);
+  color: white;
+  text-decoration: none;
+  margin: 12px 10px 0 0;
+}
+.button.outline { background: transparent; border: 1px solid white; }
+section { padding: 75px 8%; }
+section:nth-of-type(even) { background: var(--light); }
+.container { max-width: 1100px; margin: auto; }
+.section-title { color: var(--navy); font-size: 30px; margin-bottom: 10px; }
+.subtitle { color: var(--muted); margin-bottom: 30px; }
+.skills, .projects, .experience {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}
+.card {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 23px;
+  box-shadow: 0 4px 15px #00000008;
+}
+.card h3 { color: var(--navy); margin-top: 0; }
+.tag {
+  display: inline-block;
+  background: #eaf1ff;
+  color: #1d4ed8;
+  border-radius: 5px;
+  padding: 5px 10px;
+  margin: 4px;
+  font-size: 13px;
+}
+ul { padding-left: 20px; }
+li { margin-bottom: 7px; }
+.contact { text-align: center; }
+footer {
+  text-align: center;
+  background: var(--navy);
+  color: white;
+  padding: 24px;
+}
+@media(max-width:650px) {
+  nav { flex-direction: column; gap: 10px; }
+  nav a { margin: 0 7px; font-size: 12px; }
+  .hero { padding: 70px 7%; }
+  section { padding: 55px 7%; }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="logo">Bindu Rana</div>
+  <div>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-content">
+    <div class="eyebrow">SENIOR SOFTWARE DEVELOPER</div>
+    <h1>Building Reliable<br>Enterprise Applications</h1>
+    <p>
+      Senior .NET Full Stack Developer with 10+ years of experience
+      building enterprise applications, backend services and REST APIs
+      using C#, .NET Core, ASP.NET and SQL Server.
+    </p>
+    <a class="button" href="#projects">Explore My Work</a>
+    <a class="button outline" href="#contact">Get In Touch</a>
+  </div>
+</header>
+
+<section id="about">
+  <div class="container">
+    <h2 class="section-title">About Me</h2>
+    <p>
+      I am a Senior .NET Full Stack Developer with over 10 years of
+      experience in designing, developing and maintaining enterprise-level
+      software applications.
+    </p>
+    <p>
+      My expertise includes C#, .NET Core, ASP.NET MVC, Web API,
+      SQL Server and frontend technologies such as JavaScript,
+      jQuery and React. I have worked on enterprise platforms involving
+      business workflows, compliance, integrations and data management.
+    </p>
+    <p>
+      I enjoy solving complex technical problems, improving application
+      performance, maintaining secure systems and collaborating with
+      cross-functional teams to deliver quality software.
+    </p>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="container">
+    <h2 class="section-title">Technical Skills</h2>
+    <p class="subtitle">Technologies and tools I work with</p>
+    <div class="skills">
+      <div class="card">
+        <h3>Backend Development</h3>
+        <span class="tag">C#</span>
+        <span class="tag">.NET Core</span>
+        <span class="tag">ASP.NET Core</span>
+        <span class="tag">ASP.NET MVC</span>
+        <span class="tag">Web API</span>
+        <span class="tag">Entity Framework</span>
+        <span class="tag">LINQ</span>
+      </div>
+      <div class="card">
+        <h3>Database</h3>
+        <span class="tag">SQL Server</span>
+        <span class="tag">Stored Procedures</span>
+        <span class="tag">SQL Optimization</span>
+        <span class="tag">Database Design</span>
+      </div>
+      <div class="card">
+        <h3>Frontend Development</h3>
+        <span class="tag">JavaScript</span>
+        <span class="tag">React</span>
+        <span class="tag">jQuery</span>
+        <span class="tag">HTML</span>
+        <span class="tag">CSS</span>
+      </div>
+      <div class="card">
+        <h3>Engineering Practices</h3>
+        <span class="tag">REST APIs</span>
+        <span class="tag">OOP</span>
+        <span class="tag">Debugging</span>
+        <span class="tag">Code Reviews</span>
+        <span class="tag">Unit Testing</span>
+        <span class="tag">Agile / Scrum</span>
+        <span class="tag">Git</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="container">
+    <h2 class="section-title">Projects</h2>
+    <p class="subtitle">Selected enterprise and personal development projects</p>
+    <div class="projects">
+      <div class="card">
+        <h3>Vendor Insight</h3>
+        <p>
+          Enterprise vendor risk management platform supporting vendor
+          management, contracts, risk assessments, compliance screening
+          and reporting.
+        </p>
+        <ul>
+          <li>.NET and C# backend development</li>
+          <li>REST API development and SQL Server</li>
+          <li>Third-party data integrations</li>
+          <li>Security fixes and performance improvements</li>
+        </ul>
+        <span class="tag">.NET</span>
+        <span class="tag">SQL Server</span>
+        <span class="tag">REST API</span>
+      </div>
+
+      <div class="card">
+        <h3>CMOCompliance (EasyAudit)</h3>
+        <p>
+          Enterprise compliance and audit application supporting
+          business workflows, scheduled processes and integrations.
+        </p>
+        <ul>
+          <li>ASP.NET MVC, Web Forms and Web API</li>
+          <li>SQL Server database development</li>
+          <li>Windows Services and scheduled jobs</li>
+          <li>Authentication and SSO integrations</li>
+        </ul>
+        <span class="tag">ASP.NET</span>
+        <span class="tag">SQL Server</span>
+        <span class="tag">React</span>
+      </div>
+
+      <div class="card">
+        <h3>Employee Management System</h3>
+        <p>
+          Personal learning project demonstrating employee management
+          through a RESTful Web API with SQL Server.
+        </p>
+        <ul>
+          <li>Employee CRUD operations</li>
+          <li>DTO-based API design</li>
+          <li>Partial updates using PATCH</li>
+          <li>ASP.NET Core Web API</li>
+        </ul>
+        <span class="tag">.NET 10</span>
+        <span class="tag">SQL Server</span>
+        <span class="tag">Web API</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="container">
+    <h2 class="section-title">Professional Experience</h2>
+    <div class="experience">
+      <div class="card">
+        <h3>Senior .NET Full Stack Developer</h3>
+        <p>
+          10+ years of professional software development experience
+          across enterprise applications.
+        </p>
+        <ul>
+          <li>Designing and developing backend services and APIs.</li>
+          <li>Building and maintaining enterprise web applications.</li>
+          <li>Working with SQL Server and complex data workflows.</li>
+          <li>Debugging, troubleshooting and resolving production issues.</li>
+          <li>Collaborating with stakeholders and development teams.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container contact">
+    <h2 class="section-title">Let's Connect</h2>
+    <p>
+      Interested in discussing software development opportunities
+      and building impactful applications? Feel free to connect.
+    </p>
+    <a class="button"
+       href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/"
+       target="_blank">LinkedIn Profile</a>
+    <a class="button"
+       href="mailto:YOUR-EMAIL@example.com">Email Me</a>
+    <p>GitHub: <a href="https://github.com/bindurana1908"
+       target="_blank">github.com/bindurana1908</a></p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Bindu Rana | Senior .NET Full Stack Developer</p>
+</footer>
+
+</body>
+</html>
