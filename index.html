@@ -104,6 +104,38 @@ footer {
   .hero { padding: 70px 7%; }
   section { padding: 55px 7%; }
 }
+  
+/* Compact portfolio layout */
+section {
+    padding: 35px 0;
+    margin: 0;
+}
+
+section h2 {
+    margin-top: 0;
+    margin-bottom: 18px;
+}
+
+section p {
+    margin-bottom: 10px;
+}
+
+.project-card {
+    padding: 18px;
+}
+
+.project-card h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+/* Reduce spacing on smaller screens */
+@media (max-width: 768px) {
+    section {
+        padding: 25px 0;
+    }
+}
+
 </style>
 </head>
 
@@ -196,6 +228,22 @@ footer {
         <span class="tag">Agile / Scrum</span>
         <span class="tag">Git</span>
       </div>
+      
+<div class="skill-category">
+    <h3>AI-Assisted Development</h3>
+    <p>GitHub Copilot, Claude, AI-Assisted Coding, Code Review, Debugging and Test Case Generation</p>
+</div>
+
+<div class="skill-category">
+    <h3>Advanced Programming</h3>
+    <p>Asynchronous Programming, Synchronous Programming, async/await, Task-Based Programming, Multithreading, Parallel Programming, Exception Handling</p>
+</div>
+
+<div class="skill-category">
+    <h3>Development Practices</h3>
+    <p>Object-Oriented Programming, SOLID Principles, Design Patterns, Code Optimization, Debugging, Performance Tuning, Unit Testing, Code Reviews</p>
+</div>
+
     </div>
   </div>
 </section>
